@@ -1,0 +1,118 @@
+max_rows_per_run: 150
+news_days: 3
+
+news:
+  - region: Türkiye
+    hl: tr
+    gl: TR
+    ceid: TR:tr
+    queries:
+      - '"yeni fabrika" yatırım'
+      - 'fabrika "temel atma"'
+      - '"kapasite artışı" fabrika yatırımı'
+      - '"özel durum açıklaması" "yeni tesis"'
+      - '"özel durum açıklaması" kapasite artırımı'
+      - 'fabrika "dijital dönüşüm" yatırımı'
+      - '"Endüstri 4.0" fabrika yatırım'
+      - OSB yeni üretim tesisi açıldı
+      - çimento fabrikası yatırım
+      - kimya tesisi yatırım
+      - gıda fabrikası yeni yatırım
+      - enerji santrali yatırım devreye
+  - region: Orta Doğu ve Kuzey Afrika
+    hl: en
+    gl: AE
+    ceid: AE:en
+    queries:
+      - new factory Egypt investment
+      - new plant Morocco manufacturing
+      - new factory Saudi Arabia manufacturing
+      - UAE manufacturing plant expansion
+      - Algeria factory investment
+      - Iraq factory construction
+  - region: Avrupa ve Rusya-Ukrayna
+    hl: en
+    gl: US
+    ceid: US:en
+    queries:
+      - new manufacturing plant Romania
+      - new factory Bulgaria investment
+      - new factory Serbia investment
+      - Poland plant expansion manufacturing
+      - Ukraine factory investment
+      - Georgia Azerbaijan factory investment
+  - region: Orta Asya
+    hl: en
+    gl: US
+    ceid: US:en
+    queries:
+      - Kazakhstan new plant construction
+      - Uzbekistan new factory investment
+      - Turkmenistan plant construction
+
+news_must_match:
+  - fabrika
+  - tesis
+  - üretim
+  - yatırım
+  - kapasite
+  - factory
+  - plant
+  - manufactur
+  - production
+  - facility
+  - capacity
+
+news_exclude:
+  - konut
+  - rezidans
+  - futbol
+  - otomobil kampanya
+  - borsa yorumu
+  - hisse hedef fiyat
+  - real estate
+  - stadium
+
+jobs:
+  results_per_search: 20
+  hours_old: 72
+  sites: [indeed, google]
+  searches:
+    - {term: "OPC UA", country: turkey, location: Turkey}
+    - {term: "MES mühendisi", country: turkey, location: Turkey}
+    - {term: "SCADA", country: turkey, location: Turkey}
+    - {term: "otomasyon mühendisi", country: turkey, location: Turkey}
+    - {term: "dijital dönüşüm uzmanı üretim", country: turkey, location: Turkey}
+    - {term: "DCS engineer", country: turkey, location: Turkey}
+    - {term: "automation engineer", country: egypt, location: Egypt}
+    - {term: "SCADA engineer", country: saudiarabia, location: Saudi Arabia}
+    - {term: "automation engineer", country: unitedarabemirates, location: United Arab Emirates}
+    - {term: "MES engineer", country: morocco, location: Morocco}
+    - {term: "automation engineer", country: romania, location: Romania}
+    - {term: "SCADA", country: ukraine, location: Ukraine}
+
+jobs_must_match:
+  - opc
+  - scada
+  - mes
+  - dcs
+  - plc
+  - historian
+  - mqtt
+  - otomasyon
+  - automation
+  - dijital dönüşüm
+  - digital transformation
+  - industry 4.0
+  - endüstri 4.0
+
+jobs_exclude_companies:
+  - asp otomasyon
+  - opc turkey
+  - kariyer
+  - randstad
+  - adecco
+  - manpower
+  - hays
+  - michael page
+  - reed
