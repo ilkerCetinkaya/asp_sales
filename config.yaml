@@ -19,6 +19,15 @@ news:
       - kimya tesisi yatırım
       - gıda fabrikası yeni yatırım
       - enerji santrali yatırım devreye
+      - DCS modernizasyon
+      - '"DCS" ihale'
+      - gübre fabrikası yatırım
+      - şeker fabrikası modernizasyon
+      - kağıt makinesi yatırım
+      - petrokimya tesisi yatırım
+      - çelik tesisi ark ocağı yatırım
+      - atıksu arıtma tesisi kapasite artırımı ihale
+      - doğal gaz kombine çevrim santrali yeni ünite
   - region: Orta Doğu ve Kuzey Afrika
     hl: en
     gl: AE
@@ -30,6 +39,10 @@ news:
       - UAE manufacturing plant expansion
       - Algeria factory investment
       - Iraq factory construction
+      - cement plant tender Iraq
+      - new cement line Egypt Algeria
+      - fertilizer plant construction Egypt Algeria
+      - DCS upgrade power plant Middle East
   - region: Avrupa ve Rusya-Ukrayna
     hl: en
     gl: US
@@ -47,6 +60,7 @@ news:
     ceid: US:en
     queries:
       - Kazakhstan new plant construction
+      - cement plant construction Kazakhstan Uzbekistan Tajikistan
       - Uzbekistan new factory investment
       - Turkmenistan plant construction
 
@@ -90,6 +104,10 @@ jobs:
     - {term: "MES engineer", country: morocco, location: Morocco}
     - {term: "automation engineer", country: romania, location: Romania}
     - {term: "SCADA", country: ukraine, location: Ukraine}
+    - {term: "DCS mühendisi", country: turkey, location: Turkey}
+    - {term: "enstrümantasyon ve kontrol mühendisi", country: turkey, location: Turkey}
+    - {term: "DCS engineer", country: saudi arabia, location: Saudi Arabia}
+    - {term: "DCS engineer", country: egypt, location: Egypt}
 
 jobs_must_match:
   - opc
