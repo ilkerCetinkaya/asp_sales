@@ -85,8 +85,8 @@ jobs:
     - {term: "dijital dönüşüm uzmanı üretim", country: turkey, location: Turkey}
     - {term: "DCS engineer", country: turkey, location: Turkey}
     - {term: "automation engineer", country: egypt, location: Egypt}
-    - {term: "SCADA engineer", country: saudiarabia, location: Saudi Arabia}
-    - {term: "automation engineer", country: unitedarabemirates, location: United Arab Emirates}
+    - {term: "SCADA engineer", country: saudi arabia, location: Saudi Arabia}
+    - {term: "automation engineer", country: united arab emirates, location: United Arab Emirates}
     - {term: "MES engineer", country: morocco, location: Morocco}
     - {term: "automation engineer", country: romania, location: Romania}
     - {term: "SCADA", country: ukraine, location: Ukraine}

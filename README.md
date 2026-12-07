@@ -1,4 +1,4 @@
-# asp-leadgen
+# asp_sales
 
 ASP Otomasyon için ücretsiz sinyal toplayıcı. 2 günde bir GitHub Actions'ta çalışır, yeni fabrika ve yatırım haberlerini (Google News RSS, KAP haberleri dahil) ve otomasyon/OPC/MES/SCADA iş ilanlarını (Indeed, Google Jobs) toplar, tekrarları ayıklar ve `data/signals.csv` dosyasına ekler. `data/latest.csv` sadece son çalışmanın yeni satırlarını içerir.
 
