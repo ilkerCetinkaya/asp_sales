@@ -1,4 +1,4 @@
-max_rows_per_run: 150
+max_rows_per_run: 300
 news_days: 3
 
 news:
@@ -28,6 +28,36 @@ news:
       - çelik tesisi ark ocağı yatırım
       - atıksu arıtma tesisi kapasite artırımı ihale
       - doğal gaz kombine çevrim santrali yeni ünite
+      - otomotiv fabrikası yeni model yatırım
+      - otomotiv yan sanayi yeni fabrika
+      - batarya fabrikası yatırım
+      - savunma sanayii yeni üretim tesisi
+      - mühimmat fabrikası yatırım
+      - ilaç fabrikası yeni tesis
+      - cam fabrikası fırın yatırım
+      - seramik fabrikası kapasite artışı
+      - plastik ambalaj fabrikası yatırım
+      - MDF levha fabrikası yatırım
+      - beyaz eşya fabrikası yatırım
+      - kablo fabrikası yatırım
+      - süt fabrikası yeni tesis
+      - maden tesisi yatırım flotasyon
+      - Çerkezköy OSB fabrika
+      - Çorlu fabrika yatırım
+      - Gebze OSB fabrika yatırım
+      - Dilovası fabrika yatırım
+      - Bursa NOSAB DOSAB TEKNOSAB fabrika
+      - Manisa OSB fabrika yatırım
+      - Sakarya OSB fabrika yatırım
+      - Kayseri OSB fabrika yatırım
+      - Konya OSB fabrika yatırım
+      - Gaziantep OSB fabrika yatırım
+      - Adana Mersin fabrika yatırım
+      - Ankara OSB fabrika yatırım
+      - İzmir Kemalpaşa Aliağa fabrika yatırım
+      - Eskişehir OSB fabrika yatırım
+      - Denizli OSB fabrika yatırım
+      - Kocaeli fabrika açılışı
   - region: Orta Doğu ve Kuzey Afrika
     hl: en
     gl: AE
@@ -108,6 +138,26 @@ jobs:
     - {term: "enstrümantasyon ve kontrol mühendisi", country: turkey, location: Turkey}
     - {term: "DCS engineer", country: saudi arabia, location: Saudi Arabia}
     - {term: "DCS engineer", country: egypt, location: Egypt}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Tekirdağ"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Kocaeli"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Bursa"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Manisa"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Sakarya"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Kayseri"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Konya"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Gaziantep"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Adana"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "Ankara"}
+    - {term: "otomasyon mühendisi", country: turkey, location: "İzmir"}
+    - {term: "SCADA", country: turkey, location: "Tekirdağ"}
+    - {term: "SCADA", country: turkey, location: "Kocaeli"}
+    - {term: "elektrik bakım mühendisi PLC", country: turkey, location: Turkey}
+    - {term: "proses kontrol mühendisi", country: turkey, location: Turkey}
+    - {term: "automation engineer", country: kazakhstan, location: Kazakhstan}
+    - {term: "automation engineer", country: azerbaijan, location: Azerbaijan}
+    - {term: "automation engineer", country: bulgaria, location: Bulgaria}
+    - {term: "automation engineer", country: serbia, location: Serbia}
+    - {term: "SCADA engineer", country: qatar, location: Qatar}
 
 jobs_must_match:
   - opc
@@ -118,6 +168,8 @@ jobs_must_match:
   - historian
   - mqtt
   - otomasyon
+  - bakım
+  - proses
   - automation
   - dijital dönüşüm
   - digital transformation
